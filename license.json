@@ -2,7 +2,7 @@
   "aktif": true,
   "expired": "20221231",
   "versi": 1,
-  "link_update": "",
+  "link_update": "https://google.com",
   "judul_expired": "⛔ Expired ⛔",
   "pesan_expired": "🚫 The application validity period has expired.",
   "pesan_blokir": "🚫 Application has been blocked.",
