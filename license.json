@@ -1,0 +1,16 @@
+{
+  "aktif": true,
+  "expired": "20221231",
+  "versi": 1,
+  "link_update": "",
+  "judul_expired": "⛔ Expired ⛔",
+  "pesan_expired": "🚫 The application validity period has expired.",
+  "pesan_blokir": "🚫 Application has been blocked.",
+  "pesan": "Please Registration Members VIP 🚫",
+  "tombol_telegram": "Send to Telegram",
+  "url_telegram": "https://t.me/kebodungkul?text=",
+  "teks_telegram": "Hi Admin, I am having problems with the VIP application..",
+  "judul_update": "🔄 Update",
+  "pesan_update": "Versi baru tersedia. Silakan update aplikasi.",
+  "tombol_update": "Update"
+}
